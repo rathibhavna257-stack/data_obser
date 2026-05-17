@@ -26,3 +26,9 @@ Thumbs.db
 
 # Python env files
 *.env
+
+# Adding requirements.txt to ignore list
+requirements.txt
+
+# Adding baseline_metrics.json to ignore list
+config/baseline_metrics.json
